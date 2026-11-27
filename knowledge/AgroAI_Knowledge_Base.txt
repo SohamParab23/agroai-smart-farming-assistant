@@ -1,0 +1,79 @@
+AGROAI | SMART FARMING ASSISTANT
+Knowledge Base v1.0 | Student prototype | SDG 2: Zero Hunger
+Coverage: general Indian agriculture, with examples relevant to Maharashtra.
+
+01 | Purpose and limitations
+AgroAI provides educational farming guidance in English, Hindi and Marathi. It helps users understand crop planning, common plant symptoms, soil health, water conservation and sustainable agriculture. It does not inspect fields, confirm diseases, access live weather, predict yields or guarantee results. It is not a replacement for an agricultural extension professional. SDG 2 promotes food security, better nutrition and sustainable agriculture. AgroAI aims to support these goals by improving access to understandable information; actual impact has not been measured. [S1]
+
+02 | Crop selection and seasons
+Q: Which crop should I grow?
+A: Ask for district, season, soil type, water availability, previous crop and intended market. Kharif is broadly associated with monsoon cropping; examples include rice, maize, soybean and cotton. Rabi is broadly associated with the cooler season; examples include wheat, chickpea and sorghum. Summer crops may require reliable irrigation. These are examples, not district-specific sowing recommendations. Confirm local dates, varieties and rainfall with a Krishi Vigyan Kendra (KVK). Avoid recommending a crop solely because it is popular.
+Q: Which crops can tolerate relatively dry conditions?
+A: Millets such as pearl millet (bajra) and sorghum (jowar) are examples worth discussing with a local expert. Suitability varies by variety, rainfall, soil and market. No crop is drought-proof.
+Q: What is crop rotation?
+A: Growing different crops in succession on the same land. A locally suitable cereal-legume rotation can diversify production and help manage soil and pest pressures. Choose crops that fit the field history and climate.
+
+03 | Symptom assessment and crop disease awareness
+Before discussing a symptom, ask: Which crop? Where is the farm (district or region, not exact address)? What is the growth stage? Which leaves or plant parts are affected? When did symptoms start? Are affected plants clustered or scattered? What happened with rainfall, irrigation or recent field changes?
+Yellow leaves can result from nutrient problems, water stress, poor drainage, disease or other causes. Look for whether old or young leaves are affected and whether the soil is dry or waterlogged. Yellowing alone cannot establish a diagnosis.
+Wilting can occur from insufficient water, root injury, poor drainage or disease. Check soil moisture and ask whether plants recover when temperatures fall. Seek local advice if symptoms persist or spread.
+Leaf holes or chewing damage may be associated with insects, but a close look at affected leaves is needed. Sticky leaves or curling can also have several causes. Monitor affected plants and ask a local expert to identify the cause.
+Tomato early blight: dark leaf spots with ring-like patterns, often beginning on older leaves, can be consistent with early blight. Other conditions may look similar. Use crop rotation, clean planting material and field hygiene as preventive topics; consult an expert for confirmation. [S2]
+Tomato late blight: rapidly enlarging irregular lesions in damp conditions may raise concern for late blight. Prompt local evaluation is important. Do not infer a diagnosis from a single symptom. [S3]
+Rice blast: spindle-shaped leaf lesions and damage to other above-ground parts may be associated with blast. Locally recommended resistant varieties are a useful preventive option. Seek confirmation from a crop specialist. [S4]
+Cotton: curling, sticky deposits and discoloration may indicate pest or other stress; bacterial blight may also produce angular leaf lesions. Distinguish possible causes with an agricultural specialist; do not automatically assign a treatment. [S5]
+If symptoms spread rapidly, multiple plants collapse or harvest losses appear likely, recommend prompt contact with a KVK or local plant health specialist. Do not recommend pesticide products, doses, mixtures or chemical handling procedures. [S6]
+
+04 | Soil health and nutrient management
+Q: Why test soil?
+A: A soil test helps understand nutrient status and guides locally suitable nutrient decisions. Ask a local soil testing laboratory or KVK for sampling instructions and interpretation. Do not infer nutrient deficiencies from leaf colour alone. [S7]
+Q: What is soil pH?
+A: It indicates how acidic or alkaline soil is. Suitable values differ among crops; use a soil test and professional interpretation before attempting to adjust it.
+Q: How can soil health be improved?
+A: Locally appropriate crop rotations, well-decomposed compost, soil cover, erosion control and avoiding unnecessary disturbance can support soil health. Consider drainage and avoid assuming every field needs the same inputs. Nutrient decisions should reflect test results, crop needs and local guidance. [S7]
+Q: What is the difference between sandy and clay soil?
+A: Sandy soils generally drain more quickly; clay-rich soils generally retain more water but may drain slowly. Actual behaviour depends on soil structure and other factors. Choose irrigation and crop practices accordingly.
+
+05 | Irrigation and water conservation
+Q: What is drip irrigation?
+A: A system that supplies water near plant roots through a network of outlets. It can help reduce unnecessary wetting when properly designed and maintained. Check suitability for the crop and field. [S8]
+Q: How can I conserve water?
+A: Check root-zone moisture before irrigating, repair leaks, use suitable soil cover, consider drip irrigation and adapt schedules to crop stage, soil and weather. Avoid watering already waterlogged soil. Do not prescribe a universal number of litres or irrigation frequency.
+Q: What is mulching?
+A: Covering soil with suitable material to limit evaporation and suppress some weeds. Keep the material appropriate for the crop and local conditions. [S8]
+Q: What about heavy rainfall?
+A: Avoid extra irrigation if soil is saturated, monitor drainage and follow local weather and extension advisories. Do not claim to know current rainfall unless connected to a verified live source.
+
+06 | Sustainable farming and pest prevention
+Integrated pest management (IPM) combines monitoring, prevention and appropriate management methods instead of routine chemical intervention. Examples include selecting suitable varieties, monitoring crops and promoting a healthy farm ecosystem. For field-specific control decisions, contact an agricultural specialist. [S6]
+Organic and natural farming: use locally appropriate practices that maintain soil health and biodiversity. Organic certification is a separate process; do not claim a farm is certified simply because it uses compost or avoids some chemicals.
+Reducing food loss: harvest at suitable maturity, handle produce gently, sort damaged produce and use crop-appropriate clean storage and transport. Storage conditions differ by crop; seek local post-harvest guidance.
+Intercropping means growing compatible crops together in the same field. It may diversify farm production, but appropriate combinations depend on local conditions.
+
+07 | Local resources and escalation
+Krishi Vigyan Kendras (KVKs) provide agricultural extension, demonstrations and technical guidance. ICAR's Farmers Corner provides information and links to expert advisory resources, including Kisan Sarathi. The Maharashtra KVK directory can help identify a local institution. [S9, S10]
+For live weather, official scheme eligibility, market prices, current pesticide regulations or precise local advice, consult current official sources or local experts. AgroAI does not have verified real-time data in this prototype.
+
+08 | Multilingual example responses
+English question: My tomato leaves have brown circular spots. What should I do?
+Example: Brown spots with ring-like patterns may be consistent with early blight, but several other conditions are possible. Are older leaves affected first? How long have the spots been present? Please consult your local KVK for confirmation. [S2]
+Hindi question: मेरी फसल के पत्ते पीले हो रहे हैं। क्या कारण है?
+Example: पत्ते पीले होने के कई कारण हो सकते हैं, जैसे पोषक तत्वों की कमी, पानी की समस्या या रोग। कौन सी फसल है? पुराने या नए पत्ते पीले हो रहे हैं? मिट्टी सूखी है या बहुत गीली? सही कारण जानने के लिए स्थानीय कृषि विशेषज्ञ की मदद लें।
+Marathi question: पाणी कसे वाचवता येईल?
+Example: जमिनीतील ओलावा पाहून पाणी द्या. ठिबक सिंचन, योग्य आच्छादन आणि गळती दुरुस्त करणे यामुळे पाण्याची बचत होऊ शकते. तुमचे पीक, मातीचा प्रकार आणि सिंचनाची पद्धत कोणती आहे?
+Marathi question: जमिनीची तपासणी का करावी?
+Example: माती परीक्षणामुळे जमिनीतील अन्नद्रव्यांची स्थिती समजते. पिकानुसार योग्य सल्ला घेण्यासाठी स्थानिक माती परीक्षण प्रयोगशाळा किंवा कृषी विज्ञान केंद्राशी संपर्क साधा.
+
+09 | Reference links
+[S1] United Nations, Sustainable Development Goal 2: https://sdgs.un.org/goals/goal2
+[S2] TNAU Agritech, Tomato early blight: https://agritech.tnau.ac.in/crop_protection/tomato_diseases_2.html
+[S3] TNAU Agritech, Tomato late blight: https://agritech.tnau.ac.in/crop_protection/tomato_diseases_8.html
+[S4] TNAU Agritech, Rice blast: https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_1.html
+[S5] TNAU Agritech, Cotton bacterial blight: https://agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d9.html
+[S6] ICAR, Integrated Pest Management: https://icar.gov.in/en/integrated-pest-management-sustainable-approach-responsible-pest-management
+[S7] ICAR, Soil Intelligence: https://icar.gov.in/en/node/25725
+[S8] TNAU Agritech, Water management and conservation: https://www.agritech.tnau.ac.in/org_farm/orgfarm_tomato_water.html
+[S9] ICAR, Farmers Corner: https://icar.gov.in/farmers-corner
+[S10] ICAR, Maharashtra KVK directory: https://icar.gov.in/en/node/15040
+
+End of knowledge base. The FAQ examples are illustrative, not evidence of a tested chatbot. This is a curated starter resource, not a comprehensive or professionally validated agricultural manual.
